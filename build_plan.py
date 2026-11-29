@@ -14,9 +14,9 @@ W1 = d("2026-08-17")
 
 CHECKPOINTS = [
     {"date": "2026-10-10", "short": "parkrun",  "name": "parkrun 5K time trial", "target": "27:00-28:00"},
-    {"date": "2026-12-19", "short": "10K TT",   "name": "10K time trial",        "target": "54-57 min"},
-    {"date": "2027-03-14", "short": "RSL half", "name": "Run South London Half", "target": "sub 1:58"},
-    {"date": "2027-04-25", "short": "RACE DAY", "name": "London Marathon",       "target": "sub 4:00"},
+    {"date": "2026-12-19", "short": "10K",      "name": "10K checkpoint",        "target": "58-62 min"},
+    {"date": "2027-03-14", "short": "RSL half", "name": "Run South London Half", "target": "sets the goal"},
+    {"date": "2027-04-25", "short": "RACE DAY", "name": "London Marathon",       "target": "4:15-4:30"},
 ]
 
 PHASES = [
@@ -80,88 +80,110 @@ S = {
       (3,"easy","easy","Easy 8km","",8),
       (5,"optional","easy","Optional easy 5km","",5),
       (6,"long","easy","Long 16km, last 3km steady","",16)],
- 16: [(1,"quality","quality","Threshold 2 x 12 min","",9),
-      (3,"easy","easy","Easy 7km","",7),
-      (6,"long","easy","Long 11km cutback","",11)],
- 17: [(1,"quality","quality","Threshold 30 min continuous","",10),
-      (3,"easy","easy","Easy 8km","",8),
-      (5,"optional","easy","Optional easy 5km","",5),
-      (6,"long","easy","Long 17km easy","",17)],
- 18: [(1,"quality","quality","4 x 3 min at 5K effort","",8),
-      (3,"easy","easy","Easy 5km + 4 strides","",5),
-      (5,"race","quality","10K time trial or festive 10K","",10)],
- 19: [(1,"easy","easy","Easy 7km relaxed","Away from Wednesday",7)],
- 20: [(1,"easy","easy","Easy 6km","",6),
-      (3,"easy","easy","Easy 7km + 4 strides","",7),
+ # ---- v3 (29 Nov 2026): rebuilt from Strava review. No spin, no Tempo classes.
+ 16: [(1,"easy","easy","Easy 6km + 4 strides","Or Coopah's final session",6),
+      (3,"easy","easy","Easy 6km","",6),
+      (6,"long","easy","Long 13km easy","",13)],
+ 17: [(1,"quality","quality","Fartlek 8 x 1 min brisk / 1 min jog","",7),
+      (3,"easy","easy","Easy 6km","",6),
       (6,"long","easy","Long 14km easy","",14)],
- 21: [(1,"quality","quality","Threshold 3 x 10 min","",10),
+ 18: [(1,"easy","easy","Easy 5km + 4 strides","",5),
+      (3,"easy","easy","Easy 5km","",5),
+      (5,"race","quality","10K checkpoint","Or Sunday. On track: 58-62 min",10)],
+ 19: [(1,"easy","easy","Easy 7km","Away Wed 23 to Sun 27",7)],
+ 20: [(1,"easy","easy","Easy 6km + 4 strides","",6),
+      (3,"easy","easy","Easy 7km","",7),
+      (6,"long","easy","Long 15km easy","Ready for the block",15)],
+ 21: [(1,"quality","quality","Threshold 3 x 8 min, 2 min jog","Gel practice starts",7),
       (3,"easy","easy","Easy 7km + 4 strides","",7),
-      (5,"optional","easy","Optional easy 5km","",5),
+      (6,"long","easy","Long 15km easy","",15)],
+ 22: [(1,"quality","quality","6 x 1km at 5K effort, 2 min jog","",8),
+      (3,"easy","easy","Easy 7km","",7),
       (6,"long","easy","Long 17km easy","",17)],
- 22: [(1,"quality","quality","6 x 1km at 5K effort","",11),
+ 23: [(1,"quality","quality","Threshold 2 x 12 min","",8),
       (3,"easy","easy","Easy 8km","",8),
-      (5,"optional","easy","Optional easy 5km","",5),
       (6,"long","easy","Long 19km easy","",19)],
- 23: [(1,"quality","quality","Threshold 30 min continuous","",10),
+ 24: [(1,"quality","quality","5 x 3 min at 5K effort","",7),
+      (3,"easy","easy","Easy 6km","",6),
+      (6,"long","easy","Long 14km cutback","",14)],
+ 25: [(1,"quality","quality","Threshold 25 min continuous","",8),
       (3,"easy","easy","Easy 8km","",8),
-      (5,"optional","easy","Optional easy 5km","",5),
+      (5,"optional","easy","Optional easy 5km","Only if the body feels good",5),
       (6,"long","easy","Long 21km, last 3km at MP","",21)],
- 24: [(1,"quality","quality","5 x 4 min at 5K effort","",9),
-      (3,"easy","easy","Easy 8km","",8),
-      (5,"optional","easy","Optional easy 5km","",5),
-      (6,"long","easy","Long 15km cutback","",15)],
- 25: [(1,"quality","quality","Threshold 2 x 15 min","",10),
-      (3,"easy","easy","Easy 8km","",8),
-      (5,"optional","easy","Optional easy 5km","",5),
-      (6,"long","easy","Long 23km easy","",23)],
- 26: [(1,"quality","quality","Steady 40 min","",8),
-      (3,"easy","easy","Easy 8km","",8),
-      (5,"optional","easy","Optional easy 5km","",5),
-      (6,"long","easy","Long 17km with 5km at MP","",17)],
- 27: [(1,"quality","quality","Threshold 3 x 10 min","",10),
+ 26: [(1,"quality","quality","Threshold 3 x 10 min","",9),
       (3,"easy","easy","Easy 8km + 4 strides","",8),
       (5,"optional","easy","Optional easy 5km","",5),
-      (6,"long","easy","Long 25km easy","",25)],
- 28: [(1,"quality","quality","30 min at marathon pace","",9),
+      (6,"long","easy","Long 23km easy","",23)],
+ 27: [(1,"quality","quality","Steady 30 min","",7),
+      (3,"easy","easy","Easy 7km","",7),
+      (5,"optional","easy","Optional easy 5km","",5),
+      (6,"long","easy","Long 17km with 5km at MP","Cutback week",17)],
+ 28: [(1,"quality","quality","2 x 15 min at marathon pace","",9),
       (3,"easy","easy","Easy 8km","",8),
       (5,"optional","easy","Optional easy 5km","",5),
-      (6,"long","easy","Long 27km easy","",27)],
+      (6,"long","easy","Long 25km easy","Biggest run before the half",25)],
  29: [(1,"quality","quality","4 x 2 min at 5K effort","",6),
       (3,"easy","easy","Easy 5km + 4 strides","",5),
-      (6,"long","easy","Long 12km relaxed","",12)],
+      (6,"long","easy","Long 12km relaxed","Freshen up",12)],
  30: [(1,"quality","quality","20 min with 10 min at MP","",6),
       (3,"easy","easy","Easy 5km + 4 strides","",5),
       (6,"race","quality","RACE: Run South London Half","Checkpoint 3. Sets your marathon goal",21)],
- 31: [(1,"easy","easy","Recovery 8km very easy","Nothing hard before Thursday",8),
+ 31: [(1,"easy","easy","Recovery 6km very easy","Nothing hard before Thursday",6),
       (3,"easy","easy","Easy 8km","",8),
       (5,"optional","easy","Optional easy 5km","",5),
-      (6,"long","easy","Long 26km relaxed","",26)],
+      (6,"long","easy","Long 24km relaxed","",24)],
  32: [(1,"quality","quality","2 x 20 min at marathon pace","",10),
       (3,"easy","easy","Easy 8km","",8),
       (5,"optional","easy","Optional easy 5km","",5),
-      (6,"long","quality","Long 30-32km or 3:30, whichever first","Dress rehearsal: kit, breakfast, gels",31)],
+      (6,"long","quality","Long 28-30km or 3:30, whichever first","Dress rehearsal: kit, breakfast, gels",29)],
  33: [(1,"quality","quality","30 min at marathon pace","",9),
       (3,"easy","easy","Easy 8km","",8),
       (5,"optional","easy","Optional easy 5km","",5),
-      (6,"long","quality","Long 24km with 10km at MP","Last big one. Strength to maintenance",24)],
+      (6,"long","quality","Long 22km with 8km at MP","Strength to maintenance",22)],
  34: [(1,"quality","quality","3 x 8 min at marathon pace","Taper begins",9),
       (3,"easy","easy","Easy 7km + 4 strides","",7),
       (6,"long","easy","Long 18km easy","",18)],
  35: [(1,"quality","quality","2 x 10 min at marathon pace","",8),
       (3,"easy","easy","Easy 6km + 4 strides","",6),
-      (6,"long","quality","Long 13km with 3km at MP","",13)],
- 36: [(1,"quality","quality","Easy 6km with 4 x 1 min at MP","",6),
-      (3,"easy","easy","Easy 5km + 4 strides","",5),
-      (4,"easy","easy","Shakeout 20 min jog","Lay out kit, pin number, sort gels",3),
-      (6,"race","quality","RACE DAY: London Marathon","",42)],
+      (6,"long","quality","Long 13km with 3km at MP","Sleep is training now",13)],
+ 36: [(0,"quality","quality","Easy 6km with 4 x 1 min at MP","Last session with any intent",6),
+      (2,"optional","easy","Optional 20 min very easy jog","Only if twitchy",3),
+      (3,"easy","easy","Easy 4km + 4 strides","",4),
+      (4,"easy","easy","Shakeout 15 min jog","Pack everything for Sunday tonight",2),
+      (6,"race","quality","RACE DAY: London Marathon","Start slower than feels right",42)],
 }
 
-# Non-run defaults by weekday
+# Non-run defaults by weekday. NONRUN = v2 (weeks 1-15, kept so history and the
+# Strava verdicts stay true to what was planned at the time). NONRUN_V3 = from week 16.
+V3_FROM = 16
 NONRUN = {
     0: ("rest",     "Rest · or yoga, reformer or recovery class", ""),
     2: ("strength", "Strength · gym session or Tempo class",      "Glutes & Legs or Conditioning fine midweek"),
     4: ("spin",     "Indoor cycling · easy to moderate",          ""),
     5: ("strength", "Strength · Tempo class",                     "Core & Upper is safest before a long run"),
+}
+
+NONRUN_V3 = {
+    0: ("rest",     "Rest day",                            ""),
+    2: ("strength", "Strength A · legs, 20-30 min",        "Squat, RDL, split squat, calf raises, side plank"),
+    4: ("strength", "Strength B · hips & core, 20 min",    "Optional. Skip if legs feel heavy"),
+}
+# From week 33 strength drops to one light session; nothing new in race week.
+NONRUN_TAPER = {
+    0: ("rest",     "Rest day",                            ""),
+    2: ("strength", "Strength · light maintenance",        "Lighter weights, nothing new"),
+}
+
+# One-off days that override the weekday defaults.
+SPECIAL = {
+    "2026-12-20": ("rest", "Rest · or 10K today if not run Saturday", ""),
+    "2026-12-23": ("rest", "Away · enjoy Christmas", "Optional easy jog if it appeals"),
+    "2026-12-24": ("rest", "Away · enjoy Christmas", "Optional easy jog if it appeals"),
+    "2026-12-25": ("rest", "Away · enjoy Christmas", ""),
+    "2026-12-26": ("rest", "Away · enjoy Christmas", "Optional easy jog if it appeals"),
+    "2026-12-27": ("rest", "Away · enjoy Christmas", "Optional easy jog if it appeals"),
+    "2027-04-20": ("rest", "Rest · Expo for both race numbers", "In and out. Carbs start creeping up"),
+    "2027-04-24": ("rest", "Spectator day · cheer your partner on", "No run. Comfy trainers, snacks, home by 4pm"),
 }
 
 RACE_SHOE_DATES = {"2027-03-14", "2027-03-28", "2027-04-04", "2027-04-18", "2027-04-25"}
@@ -178,7 +200,7 @@ def run_hour(day, dow, stype):
         return (12, "12:30")
     return (18, "18:00")
 
-def shoe(day, dow, stype):
+def shoe(day, dow, stype, hero=""):
     ds = day.isoformat()
     if ds in RACE_SHOE_DATES:
         return "race_shoe"
@@ -186,11 +208,13 @@ def shoe(day, dow, stype):
         return "triumph_23"
     if stype == "optional":
         return "triumph_20"
-    if "Recovery" in ds:
+    if "Recovery" in hero:
         return "triumph_20"
     return "novablast_5"
 
-def pace_for(stype, hero):
+def pace_for(stype, hero, w=36):
+    if w >= V3_FROM:
+        return pace_v3(stype, hero)
     h = hero.lower()
     if "race day" in h:            return "MP 5:55/km \u00b7 Zone 3 \u00b7 first 10km must feel easy"
     if "run south london" in h:    return "Target sub 1:58 \u00b7 5:35/km \u00b7 Zone 3-4"
@@ -212,6 +236,28 @@ def pace_for(stype, hero):
     return "7:15-8:00/km \u00b7 Zone 2"
 
 
+def pace_v3(stype, hero):
+    """v3 paces (29 Nov 2026), recalibrated to 2026 Strava data. MP 6:10 until RSL."""
+    h = hero.lower()
+    if "race day" in h:            return "Goal pace from RSL result · first 10km embarrassingly easy"
+    if "run south london" in h:    return "Race it · even splits · Zone 3-4"
+    if "10k checkpoint" in h:      return "Target 58-62 min · Zone 4"
+    if "shakeout" in h:            return "8:00/km · Zone 1-2 · loosen up only"
+    if "jog" in h and stype == "optional": return "8:00/km · Zone 1-2"
+    if "recovery" in h:            return "7:30-8:00/km · HR under 150"
+    if "at mp" in h or "marathon pace" in h:
+        if stype == "long":        return "6:55-7:30/km, MP segment 6:10/km"
+        if "easy" in h:            return "6:50-7:30/km, MP bursts 6:10/km"
+        return "6:10/km (MP) · HR ~162-168"
+    if "threshold" in h:           return "6:05-6:20/km · HR ~170-178"
+    if "5k effort" in h:           return "5:45-6:00/km · hard but repeatable"
+    if "fartlek" in h:             return "Brisk 6:00/km, jog 7:30/km"
+    if "steady" in h:              return "6:30-6:45/km · Zone 3 low"
+    if stype == "long":            return "6:55-7:30/km · HR under 162"
+    return "6:50-7:30/km · HR under 160"
+
+
+MINS_PER_KM_V3 = {"easy": 7.2, "long": 7.2, "quality": 6.6, "optional": 7.6, "race": 6.1}
 MINS_PER_KM = {"easy": 7.6, "long": 7.4, "quality": 6.6, "optional": 7.8, "race": 5.7}
 
 
@@ -248,11 +294,12 @@ for w in range(1, 37):
         if dow in planned:
             _, stype, kit, hero, detail, km = planned[dow]
             h, disp = run_hour(day, dow, stype)
-            mins = int(round(km * MINS_PER_KM.get(stype, 7.4)))
+            rates = MINS_PER_KM_V3 if w >= V3_FROM else MINS_PER_KM
+            mins = int(round(km * rates.get(stype, 7.4)))
             rec.update({"type": stype, "kit": kit, "hero": hero, "km": km,
-                        "mins": mins, "pace": pace_for(stype, hero),
+                        "mins": mins, "pace": pace_for(stype, hero, w),
                         "hr_cap": hr_cap_for(stype, hero),
-                        "hour": h, "at": disp, "shoe": shoe(day, dow, stype)})
+                        "hour": h, "at": disp, "shoe": shoe(day, dow, stype, hero)})
             if w >= 21 and mins >= 90:
                 gels = 1 + max(0, (mins - 30) // 40)
                 rec["fuel"] = gels
@@ -261,11 +308,21 @@ for w in range(1, 37):
                 rec["note"] = detail
         elif w == 4:
             rec.update({"type": "rest", "hero": "Holiday · walk lots, jog only if it appeals"})
-        elif day.isoformat() == "2027-04-24":
-            rec.update({"type": "rest", "hero": "Busy today, which is fine",
-                        "note": "Off your feet, sip water, eat carbs, early dinner"})
+        elif day.isoformat() in SPECIAL:
+            t, hero, detail = SPECIAL[day.isoformat()]
+            rec.update({"type": t, "hero": hero})
+            if detail:
+                rec["note"] = detail
         else:
-            t, hero, detail = NONRUN.get(dow, ("rest", "Rest day", ""))
+            if w < V3_FROM:
+                table = NONRUN
+            elif w < 33:
+                table = NONRUN_V3
+            elif w < 36:
+                table = NONRUN_TAPER
+            else:
+                table = {}
+            t, hero, detail = table.get(dow, ("rest", "Rest day", ""))
             rec.update({"type": t, "hero": hero})
             if detail:
                 rec["note"] = detail
@@ -349,17 +406,20 @@ shoes = [
 ]
 
 payload = {
-  "meta": {"version": "3.0", "generated": dt.date.today().isoformat(),
+  "meta": {"version": "3.1", "generated": dt.date.today().isoformat(),
            "race": {"name": "London Marathon", "date": RACE.isoformat()},
-           "mp_provisional": "5:55/km", "easy_hr_cap": 160},
+           "mp_provisional": "6:10/km", "easy_hr_cap": 160},
   "phases": PHASES, "checkpoints": CHECKPOINTS,
   "completed": [], "weeks": weeks, "days": days, "kit": kit, "shoes": shoes
 }
 
+# Writes next to this script, so it runs the same anywhere (repo checkout or not).
+import os
+HERE = os.path.dirname(os.path.abspath(__file__))
 out = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
-open("/home/claude/plan/today.json", "w").write(out)
+open(os.path.join(HERE, "today.json"), "w").write(out)
 pretty = json.dumps(payload, ensure_ascii=False, indent=2)
-open("/home/claude/plan/today.pretty.json", "w").write(pretty)
+open(os.path.join(HERE, "today.pretty.json"), "w").write(pretty)
 print("days:", len(days))
 print("minified bytes:", len(out.encode()), "=", round(len(out.encode())/1024, 1), "kB")
 print("pretty bytes:", len(pretty.encode()), "=", round(len(pretty.encode())/1024, 1), "kB")
